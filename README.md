@@ -51,3 +51,5 @@ python classify_batch.py
 ```
 
 The default input is `Overnight Fault Message Batch (16 November 2026).csv`; optional first and second arguments override the input and output paths. A third optional argument marks leading rows whose calls were already attempted during an interrupted run; those rows receive the local fallback and are not called again. The script sends only the alert code, message subject, and message text. It does not retry failed calls; it applies the local safety-first fallback for that row and records the failed call's message ID and error type in a separate errors CSV.
+
+The committed `urgency_results.csv` contains one row for each of the 300 messages. In this run, only one OpenRouter response was usable; the other rows use the local fallback. The raw customer messages and detailed error CSV remain local and ignored by Git.
