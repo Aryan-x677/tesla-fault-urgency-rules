@@ -11,7 +11,7 @@ A small Python package that models vehicle issue reports and assigns one of thre
 
 ## Prompt note
 
-Key prompt: “Anything related to brake, pedals or steering means its safety_urgent tag no matter the code category it falls into.”
+Key prompt: "Anything related to brake, pedals or steering means its safety_urgent tag no matter the code category it falls into."
 
 One change made when translating that prompt into code: I made brake, pedal, and steering terms in the reported symptom take priority over the code and category, so an unlisted code still receives `safety_urgent` when the description mentions one of those concerns.
 
@@ -28,6 +28,26 @@ report = IssueReport(
     description="Steering pulls to the left",
 )
 assessment = assess_urgency(report)
-print(assessment.tag)  # safety_urgent
+print(assessment.urgency_tag)  # safety_urgent
 print(assessment.recommended_action)
 ```
+
+## Overnight message batch
+
+`classify_batch.py` sends one OpenRouter request per CSV message, using the free model router (`openrouter/free`) configured in `config.py`. It reads `OPENROUTER_API_KEY` from the environment or the local `.env` file. Keep `.env` private; it is ignored by Git.
+
+The batch output contains only `message_id`, `urgency_tag`, and `fix_path`. The four allowed fix paths are:
+
+- `nearest_service_center`: safety urgent when the message does not indicate that travel is unsafe.
+- `mobile_technician`: safety urgent when the vehicle is stopped, disabled, or travel is risky.
+- `within_10_hours`: wiper or washer issues tagged `soon`.
+- `remote_phone`: routine issues.
+
+Install the package, set `OPENROUTER_API_KEY` in `.env`, and run:
+
+```powershell
+python -m pip install -e .
+python classify_batch.py
+```
+
+The default input is `Overnight Fault Message Batch (16 November 2026).csv`; optional first and second arguments override the input and output paths. A third optional argument marks leading rows whose calls were already attempted during an interrupted run; those rows receive the local fallback and are not called again. The script sends only the alert code, message subject, and message text. It does not retry failed calls; it applies the local safety-first fallback for that row and records the failed call's message ID and error type in a separate errors CSV.
