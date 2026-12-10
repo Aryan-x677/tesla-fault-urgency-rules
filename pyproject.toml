@@ -1,0 +1,14 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vehicle-urgency-rules"
+version = "0.1.0"
+description = "Pydantic models and triage rules for vehicle service urgency."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.7,<3"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/vehicle_urgency_rules"]
