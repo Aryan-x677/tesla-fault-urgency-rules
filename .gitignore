@@ -10,3 +10,4 @@ build/
 !urgency_results.csv
 !booking_results.csv
 !unbooked_messages.csv
+!fault_message_report.csv
