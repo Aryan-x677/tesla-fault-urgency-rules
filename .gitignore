@@ -8,3 +8,5 @@ build/
 .env/
 *.csv
 !urgency_results.csv
+!booking_results.csv
+!unbooked_messages.csv

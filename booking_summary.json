@@ -1,0 +1,11 @@
+{
+  "planning_date": "2026-12-16",
+  "total_messages": 300,
+  "booked": 0,
+  "unbooked": 300,
+  "unique_slots_reserved": 0,
+  "model_tool_calls": 0,
+  "model_tool_errors": 0,
+  "slot_inventory_has_service_center": false,
+  "note": "Local CSV reservations only; no live booking system is connected."
+}

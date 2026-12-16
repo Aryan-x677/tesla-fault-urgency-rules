@@ -53,3 +53,15 @@ python classify_batch.py
 The default input is `Overnight Fault Message Batch (16 November 2026).csv`; optional first and second arguments override the input and output paths. A third optional argument marks leading rows whose calls were already attempted during an interrupted run; those rows receive the local fallback and are not called again. The script sends only the alert code, message subject, and message text. It does not retry failed calls; it applies the local safety-first fallback for that row and records the failed call's message ID and error type in a separate errors CSV.
 
 The committed `urgency_results.csv` contains one row for each of the 300 messages. In this run, only one OpenRouter response was usable; the other rows use the local fallback. The raw customer messages and detailed error CSV remain local and ignored by Git.
+
+## Slot booking
+
+`book_support.py` joins the urgency results to the source messages and prioritizes `safety_urgent`, then `soon`, then `routine`. For each message with a compatible future slot, the configured OpenRouter model is asked to call the `book_slot` function. That function reserves the earliest open compatible slot and prevents reuse of a `slot_id`; if the model call fails or omits a valid tool call, the local scheduler calls the same function directly. Soon messages are limited to slots within 10 hours of their received time. The script writes a full `booking_results.csv`, an `unbooked_messages.csv`, and `booking_summary.json`.
+
+Run it with:
+
+```powershell
+python book_support.py
+```
+
+By default, slots before the current date and time are excluded. Use `--as-of-date YYYY-MM-DD` to replay a historical schedule. The supplied slot inventory has no `service_center` column, so the script carries the message's requested center into the result and treats the slot inventory as shared across centers. The function reserves slots in a local CSV plan; no live service-center booking system is connected.
