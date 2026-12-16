@@ -11,6 +11,7 @@ import argparse
 import csv
 import json
 import os
+from collections import Counter
 from dataclasses import dataclass
 from datetime import date, datetime, time, timedelta
 from enum import StrEnum
@@ -347,6 +348,11 @@ def main() -> int:
         type=date.fromisoformat,
         help="Ignore slots before this date. Defaults to the current date and time; set an earlier date to replay a historical schedule.",
     )
+    parser.add_argument(
+        "--deterministic-only",
+        action="store_true",
+        help="Reserve slots through the local booking function without calling OpenRouter.",
+    )
     args = parser.parse_args()
 
     try:
@@ -360,14 +366,14 @@ def main() -> int:
     queued = sorted(joined, key=priority_key)
     reservations: list[dict[str, str]] = []
     reserved_ids: set[str] = set()
-    api_key = load_api_key()
+    api_key = None if args.deterministic_only else load_api_key()
     model_tool_calls = 0
     model_tool_errors = 0
     hand_checked_count = 0
     hand_checked_agreements = 0
     hand_checked_overrides = 0
 
-    for message, original_triage, _ in queued:
+    for index, (message, original_triage, _) in enumerate(queued, start=1):
         triage, hand_checked_applied = use_hand_checked_answer(message, original_triage)
         if message.hand_checked:
             hand_checked_count += 1
@@ -470,6 +476,8 @@ def main() -> int:
                     ),
                 }
             )
+        if index % 25 == 0 or index == len(queued):
+            print(f"Processed {index}/{len(queued)}", flush=True)
 
     fields = [
         "message_id", "service_center", "urgency_tag", "fix_path", "hand_checked",
@@ -479,6 +487,8 @@ def main() -> int:
     write_csv(args.output, reservations, fields)
     unbooked = [row for row in reservations if row["booking_status"] == "unbooked"]
     write_csv(args.unbooked, unbooked, fields)
+    unbooked_by_urgency = Counter(row["urgency_tag"] for row in unbooked)
+    unbooked_by_reason = Counter(row["reason"] for row in unbooked)
 
     summary = {
         "planning_date": planning_date.isoformat(),
@@ -488,9 +498,12 @@ def main() -> int:
         "unique_slots_reserved": len(reserved_ids),
         "model_tool_calls": model_tool_calls,
         "model_tool_errors": model_tool_errors,
+        "booking_mode": "deterministic_only" if args.deterministic_only else "model_tool_with_local_fallback",
         "hand_checked_messages": hand_checked_count,
         "hand_checked_safety_agreement_before_override": hand_checked_agreements,
         "hand_checked_urgency_overrides": hand_checked_overrides,
+        "unbooked_by_urgency": dict(unbooked_by_urgency),
+        "unbooked_by_reason": dict(unbooked_by_reason),
         "slot_inventory_has_service_center": "service_center" in read_csv(args.slots)[0],
         "note": "Local CSV reservations only; no live booking system is connected.",
     }

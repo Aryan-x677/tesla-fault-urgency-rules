@@ -1,301 +1,122 @@
 message_id,service_center,urgency_tag,fix_path,hand_checked,hand_checked_safety_fault,urgency_source,booking_status,slot_id,slot_date,slot_start_time,slot_type,bay_id,technician_id,reason
-MSG-10198,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10050,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10002,San Jose Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10100,San Jose Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10101,Dublin Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10003,Dublin Service Center,safety_urgent,mobile_technician,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10200,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10296,Dublin Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10102,Sacramento Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10103,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10297,Sacramento Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10054,Sacramento Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10202,San Jose Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10006,Sacramento Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10027,Dublin Service Center,safety_urgent,mobile_technician,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10299,San Jose Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10107,Sacramento Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10057,Dublin Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10205,Dublin Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10009,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10032,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10110,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10062,San Jose Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10036,Dublin Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10112,San Jose Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10208,Sacramento Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10012,San Jose Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10114,Dublin Service Center,safety_urgent,mobile_technician,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10013,Dublin Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10039,Sacramento Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10066,Fremont Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10124,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10211,Fremont Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10076,San Jose Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10127,Sacramento Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10079,Fremont Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10117,Fremont Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10069,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10016,San Jose Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10131,Fremont Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10082,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10132,San Jose Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10083,Dublin Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10119,Sacramento Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10149,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10135,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10018,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10045,Sacramento Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10151,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10087,Sacramento Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10138,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10140,San Jose Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10153,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10073,Fremont Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10154,San Jose Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10091,Dublin Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10048,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10074,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10093,Sacramento Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10144,San Jose Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10157,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10095,San Jose Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10218,San Jose Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10158,Sacramento Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10223,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10096,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10174,San Jose Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10224,San Jose Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10022,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10160,Sacramento Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10176,Sacramento Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10219,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10226,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10163,San Jose Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10178,San Jose Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10165,Sacramento Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10180,Fremont Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10229,Fremont Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10248,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10230,Dublin Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10024,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10249,San Jose Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10183,San Jose Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10169,Dublin Service Center,safety_urgent,mobile_technician,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10185,Sacramento Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10233,Fremont Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10170,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10234,Dublin Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10253,San Jose Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10187,San Jose Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10172,Sacramento Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10189,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10237,San Jose Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10192,Fremont Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10259,Fremont Service Center,safety_urgent,mobile_technician,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10240,San Jose Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10193,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10262,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10243,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10196,San Jose Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10245,Sacramento Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10265,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10274,Sacramento Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10247,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10269,Fremont Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10276,Fremont Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10278,Sacramento Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10280,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10222,San Jose Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10282,Sacramento Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10283,Fremont Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10284,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10286,Sacramento Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10289,Dublin Service Center,safety_urgent,nearest_service_center,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10292,Sacramento Service Center,safety_urgent,nearest_service_center,true,true,hand_checked_safety_fault,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10001,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10099,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10199,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10051,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10004,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10026,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10298,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10058,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10108,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10035,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10210,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10075,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10125,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10116,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10015,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10042,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10068,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10129,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10133,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10150,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10089,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10142,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10225,Dublin Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10162,Dublin Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10166,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10182,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10122,Dublin Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10252,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10235,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10256,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10190,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10221,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10242,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10266,Dublin Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10279,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10288,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10294,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10295,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10052,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10201,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10053,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10104,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10005,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10055,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10105,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10203,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10028,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10056,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10106,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10007,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10029,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10204,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10300,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10030,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10008,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10031,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10059,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10109,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10060,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10033,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10206,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10010,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10034,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10061,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10207,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10111,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10011,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10063,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10037,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10113,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10209,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10064,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10038,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10065,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10040,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10115,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10014,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10041,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10067,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10077,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10126,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10078,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10212,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10128,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10080,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10081,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10213,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10130,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10070,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10118,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10043,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10017,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10214,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10071,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10084,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10134,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10044,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10085,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10136,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10215,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10086,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10072,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10137,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10046,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10088,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10139,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10019,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10152,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10216,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10120,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10047,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10090,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10141,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10020,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10155,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10217,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10143,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10092,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10156,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10094,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10021,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10049,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10145,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10121,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10159,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10146,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10097,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10175,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10161,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10098,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10147,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10177,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10148,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10227,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10023,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10164,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10179,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10228,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10181,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10167,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10220,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10231,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10168,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10250,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10232,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10184,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10251,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10186,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10171,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10254,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10188,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10236,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10255,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10173,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10257,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10238,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10191,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10258,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10239,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10260,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10241,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10261,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10194,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10195,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10263,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10244,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10264,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10197,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10273,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10246,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10267,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10275,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10268,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10270,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10271,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10277,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10281,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10123,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10285,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10025,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10287,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10272,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10290,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10291,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
-MSG-10293,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No compatible slots on or after the planning date; listed slots have expired.
+MSG-10001,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10099,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10199,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10051,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10004,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10026,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10298,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10058,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10108,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10035,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10210,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10075,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10125,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10116,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10015,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10042,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10068,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10129,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10133,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10150,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10089,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10142,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10225,Dublin Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10162,Dublin Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10166,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10182,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10122,Dublin Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10252,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10235,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10256,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10190,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10221,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10242,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10266,Dublin Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
+MSG-10136,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10215,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10086,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10072,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10137,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10046,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10088,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10139,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10019,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10152,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10216,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10120,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10047,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10090,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10141,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10020,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10155,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10217,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10143,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10092,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10156,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10094,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10021,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10049,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10145,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10121,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10159,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10146,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10097,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10175,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10161,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10098,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10147,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10177,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10148,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10227,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10023,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10164,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10179,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10228,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10181,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10167,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10220,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10231,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10168,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10250,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10232,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10184,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10251,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10186,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10171,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10254,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10188,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10236,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10255,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10173,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10257,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10238,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10191,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10258,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10239,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10260,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10241,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10261,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10194,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10195,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10263,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10244,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10264,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10197,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10273,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10246,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10267,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10275,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10268,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10270,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10271,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10277,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10281,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10123,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10285,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10025,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10287,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10272,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10290,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10291,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+MSG-10293,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
