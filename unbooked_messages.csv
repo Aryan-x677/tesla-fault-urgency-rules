@@ -1,122 +1,88 @@
-message_id,service_center,urgency_tag,fix_path,hand_checked,hand_checked_safety_fault,urgency_source,booking_status,slot_id,slot_date,slot_start_time,slot_type,bay_id,technician_id,reason
-MSG-10001,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10099,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10199,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10051,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10004,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10026,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10298,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10058,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10108,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10035,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10210,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10075,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10125,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10116,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10015,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10042,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10068,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10129,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10133,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10150,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10089,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10142,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10225,Dublin Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10162,Dublin Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10166,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10182,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10122,Dublin Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10252,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10235,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10256,San Jose Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10190,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10221,Sacramento Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10242,Fremont Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10266,Dublin Service Center,soon,within_10_hours,false,,urgency_results,unbooked,,,,,,,No compatible open slot within 10 hours of the message.
-MSG-10136,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10215,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10086,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10072,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10137,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10046,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10088,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10139,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10019,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10152,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10216,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10120,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10047,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10090,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10141,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10020,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10155,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10217,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10143,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10092,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10156,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10094,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10021,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10049,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10145,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10121,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10159,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10146,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10097,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10175,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10161,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10098,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10147,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10177,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10148,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10227,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10023,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10164,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10179,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10228,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10181,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10167,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10220,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10231,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10168,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10250,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10232,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10184,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10251,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10186,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10171,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10254,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10188,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10236,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10255,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10173,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10257,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10238,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10191,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10258,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10239,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10260,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10241,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10261,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10194,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10195,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10263,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10244,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10264,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10197,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10273,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10246,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10267,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10275,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10268,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10270,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10271,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10277,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10281,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10123,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10285,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10025,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10287,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10272,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10290,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10291,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
-MSG-10293,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,,,,,,,No remaining open slot of a compatible type.
+message_id,service_center,urgency_tag,fix_path,hand_checked,hand_checked_safety_fault,urgency_source,booking_status,late,slot_id,slot_date,slot_start_time,slot_type,bay_id,technician_id,reason
+MSG-10136,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10215,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10086,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10072,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10137,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10046,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10088,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10139,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10019,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10152,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10216,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10120,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10047,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10090,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10141,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10020,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10155,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10217,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10143,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10092,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10156,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10094,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10021,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10049,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10145,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10121,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10159,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10146,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10097,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10175,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10161,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10098,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10147,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10177,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10148,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10227,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10023,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10164,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10179,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10228,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10181,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10167,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10220,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10231,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10168,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10250,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10232,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10184,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10251,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10186,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10171,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10254,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10188,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10236,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10255,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10173,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10257,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10238,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10191,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10258,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10239,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10260,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10241,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10261,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10194,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10195,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10263,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10244,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10264,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10197,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10273,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10246,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10267,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10275,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10268,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10270,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10271,Dublin Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10277,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10281,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10123,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10285,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10025,Sacramento Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10287,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10272,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10290,San Jose Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10291,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.
+MSG-10293,Fremont Service Center,routine,remote_phone,false,,urgency_results,unbooked,false,,,,,,,No remaining open slot of a compatible type.

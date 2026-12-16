@@ -1,9 +1,10 @@
 {
   "planning_date": "2026-11-16",
   "total_messages": 300,
-  "booked": 179,
-  "unbooked": 121,
-  "unique_slots_reserved": 179,
+  "booked": 213,
+  "unbooked": 87,
+  "booked_late": 34,
+  "unique_slots_reserved": 213,
   "model_tool_calls": 0,
   "model_tool_errors": 0,
   "booking_mode": "deterministic_only",
@@ -11,11 +12,9 @@
   "hand_checked_safety_agreement_before_override": 60,
   "hand_checked_urgency_overrides": 0,
   "unbooked_by_urgency": {
-    "soon": 34,
     "routine": 87
   },
   "unbooked_by_reason": {
-    "No compatible open slot within 10 hours of the message.": 34,
     "No remaining open slot of a compatible type.": 87
   },
   "slot_inventory_has_service_center": false,

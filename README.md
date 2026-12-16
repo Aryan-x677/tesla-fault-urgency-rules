@@ -56,7 +56,7 @@ The committed `urgency_results.csv` contains one row for each of the 300 message
 
 ## Slot booking
 
-`book_support.py` joins the urgency results to the source messages and prioritizes `safety_urgent`, then `soon`, then `routine`. For each message with a compatible future slot, the configured OpenRouter model is asked to call the `book_slot` function. That function reserves the earliest open compatible slot and prevents reuse of a `slot_id`; if the model call fails or omits a valid tool call, the local scheduler calls the same function directly. Soon messages are limited to slots within 10 hours of their received time. The script writes a full `booking_results.csv`, an `unbooked_messages.csv`, and `booking_summary.json`.
+`book_support.py` joins the urgency results to the source messages and prioritizes `safety_urgent`, then `soon`, then `routine`. For each message with a compatible future slot, the configured OpenRouter model is asked to call the `book_slot` function. That function reserves the earliest open compatible slot and prevents reuse of a `slot_id`; if the model call fails or omits a valid tool call, the local scheduler calls the same function directly. Soon messages are first offered slots within 10 hours; if none are available, the earliest later compatible slot is booked and marked `late=true` (use `--strict-soon-deadline` to disable late bookings). The script writes a full `booking_results.csv`, an `unbooked_messages.csv`, and `booking_summary.json`.
 
 The booking script joins source messages and urgency rows by `message_id`. When `hand_checked` is true, `hand_checked_safety_fault` overrides whether the urgency is safety urgent; unchecked rows retain the urgency result because their false value is not a verified label.
 

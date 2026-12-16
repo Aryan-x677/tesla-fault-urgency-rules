@@ -353,6 +353,11 @@ def main() -> int:
         action="store_true",
         help="Reserve slots through the local booking function without calling OpenRouter.",
     )
+    parser.add_argument(
+        "--strict-soon-deadline",
+        action="store_true",
+        help="Leave soon messages unbooked if no compatible slot is available within 10 hours.",
+    )
     args = parser.parse_args()
 
     try:
@@ -366,6 +371,7 @@ def main() -> int:
     queued = sorted(joined, key=priority_key)
     reservations: list[dict[str, str]] = []
     reserved_ids: set[str] = set()
+    late_queue: list[tuple[int, str, list[str], datetime, datetime]] = []
     api_key = None if args.deterministic_only else load_api_key()
     model_tool_calls = 0
     model_tool_errors = 0
@@ -423,10 +429,15 @@ def main() -> int:
             elif deadline is not None and not any(
                 candidate.status == "open" and candidate.slot_type in compatible
                 and candidate.slot_id not in reserved_ids
-                and not_before <= candidate.starts_at <= deadline
+                and not_before <= candidate.starts_at
+                and (not args.strict_soon_deadline or candidate.starts_at <= deadline)
                 for candidate in slots
             ):
-                reason = "No compatible open slot within 10 hours of the message."
+                reason = (
+                    "No compatible open slot within 10 hours of the message."
+                    if args.strict_soon_deadline
+                    else "No remaining compatible open slot, including after the 10-hour window."
+                )
             else:
                 reason = "No remaining open slot of a compatible type."
             reservations.append(
@@ -441,15 +452,22 @@ def main() -> int:
                     ),
                     "urgency_source": "hand_checked_safety_fault" if hand_checked_applied else "urgency_results",
                     "booking_status": "unbooked",
+                    "late": "false",
                     "slot_id": "",
                     "slot_date": "",
                     "slot_start_time": "",
                     "slot_type": "",
                     "bay_id": "",
                     "technician_id": "",
-                    "reason": reason,
+                    "reason": (
+                        "No compatible open slot within 10 hours; queued for a late slot."
+                        if deadline is not None and not args.strict_soon_deadline
+                        else reason
+                    ),
                 }
             )
+            if deadline is not None and not args.strict_soon_deadline:
+                late_queue.append((len(reservations) - 1, message.message_id, compatible, not_before, deadline))
         else:
             reservations.append(
                 {
@@ -463,6 +481,7 @@ def main() -> int:
                     ),
                     "urgency_source": "hand_checked_safety_fault" if hand_checked_applied else "urgency_results",
                     "booking_status": "booked",
+                    "late": "false",
                     "slot_id": slot.slot_id,
                     "slot_date": slot.starts_at.date().isoformat(),
                     "slot_start_time": slot.starts_at.time().isoformat(timespec="minutes"),
@@ -479,9 +498,37 @@ def main() -> int:
         if index % 25 == 0 or index == len(queued):
             print(f"Processed {index}/{len(queued)}", flush=True)
 
+    late_booked = 0
+    for reservation_index, message_id, compatible, not_before, deadline in late_queue:
+        slot = book_slot(
+            message_id=message_id,
+            compatible_slot_types=compatible,
+            available_slots=slots,
+            reserved_slot_ids=reserved_ids,
+            not_before=not_before,
+        )
+        if slot is None:
+            reservations[reservation_index]["reason"] = "No remaining compatible open slot, including after the 10-hour window."
+            continue
+        record = reservations[reservation_index]
+        record.update(
+            {
+                "booking_status": "booked_late",
+                "late": "true",
+                "slot_id": slot.slot_id,
+                "slot_date": slot.starts_at.date().isoformat(),
+                "slot_start_time": slot.starts_at.time().isoformat(timespec="minutes"),
+                "slot_type": slot.slot_type,
+                "bay_id": slot.bay_id,
+                "technician_id": slot.technician_id,
+                "reason": "Booked after the 10-hour window; flagged late.",
+            }
+        )
+        late_booked += 1
+
     fields = [
         "message_id", "service_center", "urgency_tag", "fix_path", "hand_checked",
-        "hand_checked_safety_fault", "urgency_source", "booking_status",
+        "hand_checked_safety_fault", "urgency_source", "booking_status", "late",
         "slot_id", "slot_date", "slot_start_time", "slot_type", "bay_id", "technician_id", "reason",
     ]
     write_csv(args.output, reservations, fields)
@@ -495,6 +542,7 @@ def main() -> int:
         "total_messages": len(reservations),
         "booked": len(reservations) - len(unbooked),
         "unbooked": len(unbooked),
+        "booked_late": late_booked,
         "unique_slots_reserved": len(reserved_ids),
         "model_tool_calls": model_tool_calls,
         "model_tool_errors": model_tool_errors,
