@@ -372,6 +372,7 @@ def main() -> int:
     reservations: list[dict[str, str]] = []
     reserved_ids: set[str] = set()
     late_queue: list[tuple[int, str, list[str], datetime, datetime]] = []
+    routine_fallback_queue: list[tuple[int, str, datetime]] = []
     api_key = None if args.deterministic_only else load_api_key()
     model_tool_calls = 0
     model_tool_errors = 0
@@ -453,6 +454,7 @@ def main() -> int:
                     "urgency_source": "hand_checked_safety_fault" if hand_checked_applied else "urgency_results",
                     "booking_status": "unbooked",
                     "late": "false",
+                    "slot_fallback": "false",
                     "slot_id": "",
                     "slot_date": "",
                     "slot_start_time": "",
@@ -468,6 +470,8 @@ def main() -> int:
             )
             if deadline is not None and not args.strict_soon_deadline:
                 late_queue.append((len(reservations) - 1, message.message_id, compatible, not_before, deadline))
+            elif triage.urgency_tag == Urgency.ROUTINE:
+                routine_fallback_queue.append((len(reservations) - 1, message.message_id, not_before))
         else:
             reservations.append(
                 {
@@ -482,6 +486,7 @@ def main() -> int:
                     "urgency_source": "hand_checked_safety_fault" if hand_checked_applied else "urgency_results",
                     "booking_status": "booked",
                     "late": "false",
+                    "slot_fallback": "false",
                     "slot_id": slot.slot_id,
                     "slot_date": slot.starts_at.date().isoformat(),
                     "slot_start_time": slot.starts_at.time().isoformat(timespec="minutes"),
@@ -526,9 +531,38 @@ def main() -> int:
         )
         late_booked += 1
 
+    routine_fallback_booked = 0
+    all_slot_types = sorted({slot.slot_type for slot in slots})
+    for reservation_index, message_id, not_before in routine_fallback_queue:
+        slot = book_slot(
+            message_id=message_id,
+            compatible_slot_types=all_slot_types,
+            available_slots=slots,
+            reserved_slot_ids=reserved_ids,
+            not_before=not_before,
+        )
+        if slot is None:
+            reservations[reservation_index]["reason"] = "No leftover open slot of any type after the message time."
+            continue
+        record = reservations[reservation_index]
+        record.update(
+            {
+                "booking_status": "booked_fallback",
+                "slot_fallback": "true",
+                "slot_id": slot.slot_id,
+                "slot_date": slot.starts_at.date().isoformat(),
+                "slot_start_time": slot.starts_at.time().isoformat(timespec="minutes"),
+                "slot_type": slot.slot_type,
+                "bay_id": slot.bay_id,
+                "technician_id": slot.technician_id,
+                "reason": "Routine message assigned to a leftover open slot type by request.",
+            }
+        )
+        routine_fallback_booked += 1
+
     fields = [
         "message_id", "service_center", "urgency_tag", "fix_path", "hand_checked",
-        "hand_checked_safety_fault", "urgency_source", "booking_status", "late",
+        "hand_checked_safety_fault", "urgency_source", "booking_status", "late", "slot_fallback",
         "slot_id", "slot_date", "slot_start_time", "slot_type", "bay_id", "technician_id", "reason",
     ]
     write_csv(args.output, reservations, fields)
@@ -543,6 +577,7 @@ def main() -> int:
         "booked": len(reservations) - len(unbooked),
         "unbooked": len(unbooked),
         "booked_late": late_booked,
+        "routine_fallback_booked": routine_fallback_booked,
         "unique_slots_reserved": len(reserved_ids),
         "model_tool_calls": model_tool_calls,
         "model_tool_errors": model_tool_errors,
