@@ -81,8 +81,11 @@ class MessageContext(BaseModel):
     message_id: str
     service_center: str
     received_at: datetime
+    vehicle_alert_code: str = ""
     message_subject: str = ""
     message_text: str = ""
+    hand_checked: bool = False
+    hand_checked_safety_fault: bool | None = None
 
 
 @dataclass(frozen=True)
@@ -210,6 +213,34 @@ def soon_deadline(message: MessageContext, triage: TriageRow) -> datetime | None
     return None
 
 
+def use_hand_checked_answer(
+    message: MessageContext,
+    triage: TriageRow,
+) -> tuple[TriageRow, bool]:
+    """Apply the audited safety label only when the message was hand checked."""
+    if not message.hand_checked:
+        return triage, False
+    if message.hand_checked_safety_fault is None:
+        raise ValueError(f"Missing hand_checked_safety_fault for {message.message_id}")
+
+    if message.hand_checked_safety_fault:
+        unsafe_terms = (
+            "unsafe", "stopped driving", "disabled", "stranded", "cannot drive",
+            "can't drive", "parked at home",
+        )
+        issue_text = f"{message.message_subject} {message.message_text}".casefold()
+        path = "mobile_technician" if any(term in issue_text for term in unsafe_terms) else "nearest_service_center"
+        return triage.model_copy(update={"urgency_tag": Urgency.SAFETY_URGENT, "fix_path": path}), True
+
+    issue_text = f"{message.message_subject} {message.message_text}".casefold()
+    if (
+        any(term in issue_text for term in ("wiper", "windscreen washer", "windshield washer"))
+        or message.vehicle_alert_code.startswith("WIP_")
+    ):
+        return triage.model_copy(update={"urgency_tag": Urgency.SOON, "fix_path": "within_10_hours"}), True
+    return triage.model_copy(update={"urgency_tag": Urgency.ROUTINE, "fix_path": "remote_phone"}), True
+
+
 def book_slot(
     *,
     message_id: str,
@@ -332,8 +363,19 @@ def main() -> int:
     api_key = load_api_key()
     model_tool_calls = 0
     model_tool_errors = 0
+    hand_checked_count = 0
+    hand_checked_agreements = 0
+    hand_checked_overrides = 0
 
-    for message, triage, _ in queued:
+    for message, original_triage, _ in queued:
+        triage, hand_checked_applied = use_hand_checked_answer(message, original_triage)
+        if message.hand_checked:
+            hand_checked_count += 1
+            expected_safety = bool(message.hand_checked_safety_fault)
+            if (original_triage.urgency_tag == Urgency.SAFETY_URGENT) == expected_safety:
+                hand_checked_agreements += 1
+            if triage.urgency_tag != original_triage.urgency_tag:
+                hand_checked_overrides += 1
         compatible = slot_types_for(message, triage)
         deadline = soon_deadline(message, triage)
         # A report's slot cannot precede the planning time or the report itself.
@@ -387,6 +429,11 @@ def main() -> int:
                     "service_center": message.service_center,
                     "urgency_tag": triage.urgency_tag,
                     "fix_path": triage.fix_path,
+                    "hand_checked": str(message.hand_checked).lower(),
+                    "hand_checked_safety_fault": (
+                        str(message.hand_checked_safety_fault).lower() if message.hand_checked else ""
+                    ),
+                    "urgency_source": "hand_checked_safety_fault" if hand_checked_applied else "urgency_results",
                     "booking_status": "unbooked",
                     "slot_id": "",
                     "slot_date": "",
@@ -404,6 +451,11 @@ def main() -> int:
                     "service_center": message.service_center,
                     "urgency_tag": triage.urgency_tag,
                     "fix_path": triage.fix_path,
+                    "hand_checked": str(message.hand_checked).lower(),
+                    "hand_checked_safety_fault": (
+                        str(message.hand_checked_safety_fault).lower() if message.hand_checked else ""
+                    ),
+                    "urgency_source": "hand_checked_safety_fault" if hand_checked_applied else "urgency_results",
                     "booking_status": "booked",
                     "slot_id": slot.slot_id,
                     "slot_date": slot.starts_at.date().isoformat(),
@@ -420,7 +472,8 @@ def main() -> int:
             )
 
     fields = [
-        "message_id", "service_center", "urgency_tag", "fix_path", "booking_status",
+        "message_id", "service_center", "urgency_tag", "fix_path", "hand_checked",
+        "hand_checked_safety_fault", "urgency_source", "booking_status",
         "slot_id", "slot_date", "slot_start_time", "slot_type", "bay_id", "technician_id", "reason",
     ]
     write_csv(args.output, reservations, fields)
@@ -435,6 +488,9 @@ def main() -> int:
         "unique_slots_reserved": len(reserved_ids),
         "model_tool_calls": model_tool_calls,
         "model_tool_errors": model_tool_errors,
+        "hand_checked_messages": hand_checked_count,
+        "hand_checked_safety_agreement_before_override": hand_checked_agreements,
+        "hand_checked_urgency_overrides": hand_checked_overrides,
         "slot_inventory_has_service_center": "service_center" in read_csv(args.slots)[0],
         "note": "Local CSV reservations only; no live booking system is connected.",
     }

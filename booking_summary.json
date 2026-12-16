@@ -6,6 +6,9 @@
   "unique_slots_reserved": 0,
   "model_tool_calls": 0,
   "model_tool_errors": 0,
+  "hand_checked_messages": 60,
+  "hand_checked_safety_agreement_before_override": 60,
+  "hand_checked_urgency_overrides": 0,
   "slot_inventory_has_service_center": false,
   "note": "Local CSV reservations only; no live booking system is connected."
 }
