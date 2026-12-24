@@ -11,3 +11,6 @@ build/
 !booking_results.csv
 !unbooked_messages.csv
 !fault_message_report.csv
+manual_queue_messages.csv
+manual_urgency_results.csv
+manual_booking_results.csv
