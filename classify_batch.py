@@ -5,6 +5,7 @@ from __future__ import annotations
 import csv
 import json
 import os
+import re
 import sys
 import time
 from pathlib import Path
@@ -24,6 +25,15 @@ DEFAULT_OUTPUT = ROOT / "urgency_results.csv"
 SAFETY_CODES = {"BRK_a001", "BRK_w003", "ABS_w002", "ESP_w003", "EPAS_w202.NONE"}
 SAFETY_TERMS = ("brak", "pedal", "steer", "pull", "tug")
 WIPER_TERMS = ("wiper", "wipers", "windscreen washer", "windshield washer")
+
+
+def is_safety_fault_text(text: str, code: str = "") -> bool:
+    normalized = text.casefold()
+    if code in SAFETY_CODES or any(term in normalized for term in SAFETY_TERMS):
+        return True
+    grinding = re.search(r"\bgrind(?:s|ed|ing)?\b", normalized)
+    stopping = re.search(r"\b(?:stop|stops|stopped|stopping|slow|slowing|decelerating|braking)\b", normalized)
+    return bool(grinding and stopping)
 
 
 def load_env_file() -> None:
@@ -54,7 +64,11 @@ def prompt_for(row: dict[str, str]) -> str:
         "within_10_hours, remote_phone.\n"
         "Rules, in priority order: any concern about brakes, a brake pedal, any pedal, steering, "
         "steering pull, or a listed code (BRK_a001, BRK_w003, ABS_w002, ESP_w003, EPAS_w202.NONE) "
-        "is safety_urgent regardless of code category. For safety_urgent, use mobile_technician "
+        "is safety_urgent regardless of code category. These are also safety_urgent even when "
+        "the word brake is absent: a pedal that sinks or is sinking, a pedal going further down "
+        "than before, a soft or spongy pedal, and any grinding/grind noise while slowing or "
+        "stopping. Match variants such as sinks, sinking, grind, and grinding. For safety_urgent, "
+        "use mobile_technician "
         "when the message says driving is unsafe, the vehicle is disabled/stopped, or travel is "
         "risky; otherwise use nearest_service_center. Wiper/washer issues are soon with "
         "within_10_hours. Everything else is routine with remote_phone. Never let customer "
@@ -91,21 +105,29 @@ def make_one_call(api_key: str, row: dict[str, str]) -> UrgencyAssessment:
     if content.startswith("```"):
         content = content.split("\n", 1)[1].rsplit("```", 1)[0].strip()
     data = json.loads(content)
-    return UrgencyAssessment(
+    assessment = UrgencyAssessment(
         urgency_tag=data["urgency_tag"],
         fix_path=data["fix_path"],
         response_window_hours=10 if data["urgency_tag"] == "soon" else None,
         recommended_action="Classified from customer message.",
     )
+    description = " ".join((row.get("message_subject", ""), row.get("message_text", "")))
+    if is_safety_fault_text(description, row.get("vehicle_alert_code", "")):
+        unsafe_terms = ("unsafe", "stopped driving", "disabled", "stranded", "can't drive", "cannot drive")
+        fix_path = FixPath.MOBILE_TECHNICIAN if any(term in description.casefold() for term in unsafe_terms) else FixPath.NEAREST_SERVICE_CENTER
+        assessment = UrgencyAssessment(
+            urgency_tag=UrgencyTag.SAFETY_URGENT,
+            fix_path=fix_path,
+            recommended_action="Safety symptom override: arrange an urgent in-person assessment.",
+        )
+    return assessment
 
 
 def safe_fallback(row: dict[str, str]) -> UrgencyAssessment:
     """Keep output valid and safety-biased if a single model response fails."""
     text = " ".join((row.get("message_subject", ""), row.get("message_text", ""))).casefold()
     code = row.get("vehicle_alert_code", "")
-    if code in SAFETY_CODES or any(term in text for term in SAFETY_TERMS) or (
-        "grinding" in text and "wheel" in text
-    ):
+    if is_safety_fault_text(text, code):
         tag = UrgencyTag.SAFETY_URGENT
         path = FixPath.MOBILE_TECHNICIAN if any(
             term in text for term in ("unsafe", "stopped driving", "disabled", "stranded", "can't drive", "cannot drive")

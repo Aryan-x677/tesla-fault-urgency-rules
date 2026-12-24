@@ -4,7 +4,7 @@ A small Python package that models vehicle issue reports and assigns one of thre
 
 ## Rules
 
-1. Any reported issue involving brakes, a brake pedal, steering, or steering pulls is `safety_urgent`, regardless of the supplied code or system category.
+1. Any reported issue involving brakes, pedals, steering, or steering pulls is `safety_urgent`, regardless of the supplied code or system category. Pedals sinking or going further down, soft or spongy pedals, and grinding when stopping also count even if the word “brake” is absent.
 2. The safety codes `BRK_a001`, `BRK_w003`, `ABS_w002`, `ESP_w003`, and `EPAS_w202.NONE` are `safety_urgent`.
 3. Wiper issues are `soon` and should be checked within 10 hours.
 4. Other issues are `routine` and can be checked remotely over the phone.
@@ -72,7 +72,7 @@ By default, slots before the current date and time are excluded. Use `--as-of-da
 
 The Streamlit page in `app.py` reads the message, urgency, and booking CSV outputs. It sorts safety-urgent messages first, then soon, then routine; within each level, earlier `received_at` values appear first. It shows the message, urgency, fix path, booking details, and service center.
 
-The page also has a **Tag and book** form. It sends a pasted message through `classify_batch.py`, validates the result with `UrgencyAssessment`, and uses `book_support.py`'s `book_slot` function to reserve an unused compatible slot. New entries are stored in local `manual_*.csv` files, which are ignored by Git, and appear in the queue after the page refreshes. If no future compatible slot is open, the message is still added with an unbooked status.
+The page also has a **Tag and book** form. It sends a pasted message through `classify_batch.py`, validates the result with `UrgencyAssessment`, and uses `book_support.py`'s `book_slot` function to reserve an unused compatible slot. You can supply a message ID or let the page generate one. New entries are stored in local `manual_*.csv` files, which are ignored by Git, and appear in the queue after the page refreshes. If no future compatible slot is open, the message is still added with an unbooked status.
 
 Install and launch it with:
 

@@ -281,6 +281,7 @@ with st.form("manual_fault_intake", clear_on_submit=True):
     with intake_cols[1]:
         intake_center = st.selectbox("Service center", known_centers)
         intake_code = st.text_input("Alert code (optional)", value="NONE")
+        intake_id = st.text_input("Message ID (optional)", placeholder="Generated if left blank")
     submitted = st.form_submit_button("Tag and book", type="primary")
 
 if submitted:
@@ -288,7 +289,10 @@ if submitted:
         st.error("Paste a message before tagging it.")
     else:
         now = datetime.now().replace(microsecond=0)
-        message_id = f"MAN-{now:%Y%m%d%H%M%S}-{uuid4().hex[:6].upper()}"
+        message_id = intake_id.strip() or f"MAN-{now:%Y%m%d%H%M%S}-{uuid4().hex[:6].upper()}"
+        if message_id in set(queue["message_id"]):
+            st.error(f"Message ID {message_id} is already in the queue.")
+            st.stop()
         message_row = {
             "message_id": message_id,
             "received_at": now.isoformat(timespec="seconds"),

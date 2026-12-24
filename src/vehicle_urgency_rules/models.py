@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from enum import StrEnum
 
 from pydantic import BaseModel, ConfigDict, Field
@@ -57,6 +58,13 @@ def _contains_term(text: str, terms: tuple[str, ...]) -> bool:
     return any(term in normalized for term in terms)
 
 
+def _grinding_when_stopping(text: str) -> bool:
+    normalized = text.casefold()
+    grinding = re.search(r"\bgrind(?:s|ed|ing)?\b", normalized)
+    stopping = re.search(r"\b(?:stop|stops|stopped|stopping|slow|slowing|decelerating|braking)\b", normalized)
+    return bool(grinding and stopping)
+
+
 def assess_urgency(report: IssueReport) -> UrgencyAssessment:
     """Apply symptom overrides first, then known codes, then category defaults."""
 
@@ -65,9 +73,7 @@ def assess_urgency(report: IssueReport) -> UrgencyAssessment:
     code = report.code
 
     # Brake, pedal, and steering concerns always override code/category mapping.
-    if _contains_term(symptom, _SAFETY_TERMS) or (
-        _contains_term(symptom, ("grinding",)) and _contains_term(symptom, ("wheel",))
-    ):
+    if _contains_term(symptom, _SAFETY_TERMS) or _grinding_when_stopping(symptom):
         return UrgencyAssessment(
             urgency_tag=UrgencyTag.SAFETY_URGENT,
             fix_path=FixPath.NEAREST_SERVICE_CENTER,
