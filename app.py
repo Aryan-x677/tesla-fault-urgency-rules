@@ -423,7 +423,11 @@ with st.sidebar:
         "Booking status",
         options=["All", "Booked", "Booked late", "Fallback type", "Unbooked"],
     )
-    search = st.text_input("Search messages", placeholder="ID, center, subject, or text")
+    search = st.text_input(
+        "Search messages",
+        value=st.query_params.get("message", ""),
+        placeholder="ID, center, subject, or text",
+    )
 
 visible = queue[queue["urgency_tag"].isin(selected_urgencies)].copy()
 if booking_filter == "Booked":

@@ -15,6 +15,8 @@ Key prompt: "Anything related to brake, pedals or steering means its safety_urge
 
 One change made when translating that prompt into code: I made brake, pedal, and steering terms in the reported symptom take priority over the code and category, so an unlisted code still receives `safety_urgent` when the description mentions one of those concerns.
 
+The classifier asks for exactly two fields, `urgency_tag` and `fix_path`, with the allowed values listed above. Its safety prompt explicitly covers pedals sinking or going further down, soft or spongy pedals, and grind/grinding while slowing or stopping even when “brake” is absent. The returned values are validated with the Pydantic `UrgencyAssessment` model.
+
 Urgent reports should be checked at the nearest service centre when safe to travel. If travelling may be unsafe, arrange for a qualified technician to come to the vehicle. The models record this as the recommended action; they do not diagnose a vehicle or dispatch help.
 
 ## Usage
