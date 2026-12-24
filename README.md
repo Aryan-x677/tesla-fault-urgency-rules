@@ -67,3 +67,14 @@ python book_support.py
 ```
 
 By default, slots before the current date and time are excluded. Use `--as-of-date YYYY-MM-DD` to replay a historical schedule and `--deterministic-only` to skip model calls. The supplied slot inventory has no `service_center` column, so the script carries the message's requested center into the result and treats the slot inventory as shared across centers. The function reserves slots in a local CSV plan; no live service-center booking system is connected.
+
+## Morning fault queue
+
+The Streamlit page in `app.py` reads the message, urgency, and booking CSV outputs. It sorts safety-urgent messages first, then soon, then routine; within each level, earlier `received_at` values appear first. It shows the message, urgency, fix path, booking details, and service center.
+
+Install and launch it with:
+
+```powershell
+python -m pip install -e ".[dashboard]"
+streamlit run app.py
+```

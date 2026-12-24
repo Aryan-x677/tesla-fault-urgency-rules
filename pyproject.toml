@@ -10,5 +10,8 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = ["pydantic>=2.7,<3"]
 
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.35,<2", "pandas>=2.0,<4"]
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/vehicle_urgency_rules"]
