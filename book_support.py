@@ -18,7 +18,7 @@ from enum import StrEnum
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-from pydantic import BaseModel, ConfigDict, ValidationError
+from pydantic import BaseModel, ConfigDict, ValidationError, field_validator
 
 from config import OPENROUTER_CHAT_COMPLETIONS_URL, OPENROUTER_MODEL_ID
 
@@ -87,6 +87,13 @@ class MessageContext(BaseModel):
     message_text: str = ""
     hand_checked: bool = False
     hand_checked_safety_fault: bool | None = None
+
+    @field_validator("hand_checked_safety_fault", mode="before")
+    @classmethod
+    def empty_hand_checked_label_is_none(cls, value: object) -> object:
+        if value == "":
+            return None
+        return value
 
 
 @dataclass(frozen=True)
