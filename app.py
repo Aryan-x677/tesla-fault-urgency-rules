@@ -402,6 +402,20 @@ if submitted:
 
 queue["booked_slot"] = queue.apply(booked_slot_label, axis=1)
 booked_mask = queue["slot_id"].ne("")
+queue["wait_until_slot"] = "—"
+arrival_times = pd.to_datetime(queue["received_at"], errors="coerce")
+slot_times = pd.to_datetime(
+    queue["slot_date"].astype(str) + " " + queue["slot_start_time"].astype(str),
+    errors="coerce",
+)
+wait_hours = (slot_times - arrival_times).dt.total_seconds() / 3600
+safety_rows = queue["urgency_tag"].eq("safety_urgent") & booked_mask
+queue.loc[safety_rows & wait_hours.notna(), "wait_until_slot"] = wait_hours.loc[safety_rows & wait_hours.notna()].map(lambda hours: f"{hours:.1f} hours")
+over_day_mask = safety_rows & wait_hours.gt(24)
+queue.loc[over_day_mask, "wait_until_slot"] = "⚠ " + queue.loc[over_day_mask, "wait_until_slot"]
+if over_day_mask.any():
+    overdue_ids = ", ".join(queue.loc[over_day_mask, "message_id"].astype(str).tolist())
+    st.warning(f"{int(over_day_mask.sum())} safety-urgent message(s) wait more than 24 hours for a booked slot: {overdue_ids}")
 late_mask = queue["late"].str.casefold().eq("true")
 fallback_mask = queue["slot_fallback"].str.casefold().eq("true")
 
@@ -446,13 +460,20 @@ if search.strip():
     visible = visible[mask]
 
 st.subheader(f"Messages ({len(visible)})")
+def highlight_long_urgent_waits(frame: pd.DataFrame) -> pd.DataFrame:
+    styles = pd.DataFrame("", index=frame.index, columns=frame.columns)
+    long_wait = frame["wait_until_slot"].astype(str).str.startswith("⚠")
+    styles.loc[long_wait, :] = "background-color: #fff1f0; color: #8a1c13; font-weight: 600"
+    return styles
+
+
 st.dataframe(
     visible[
         [
             "message_id", "received_at", "urgency_tag", "fix_path", "booking_status",
-            "booked_slot", "service_center", "message_subject", "message_text",
+            "booked_slot", "wait_until_slot", "service_center", "message_subject", "message_text",
         ]
-    ],
+    ].style.apply(highlight_long_urgent_waits, axis=None),
     hide_index=True,
     use_container_width=True,
     height=600,
@@ -463,6 +484,7 @@ st.dataframe(
         "fix_path": st.column_config.TextColumn("Action", width="medium"),
         "booking_status": st.column_config.TextColumn("Booking", width="small"),
         "booked_slot": st.column_config.TextColumn("Booked slot", width="large"),
+        "wait_until_slot": st.column_config.TextColumn("Urgent wait", width="small"),
         "service_center": st.column_config.TextColumn("Service center", width="medium"),
         "message_subject": st.column_config.TextColumn("Subject", width="medium"),
         "message_text": st.column_config.TextColumn("Customer message", width="large"),

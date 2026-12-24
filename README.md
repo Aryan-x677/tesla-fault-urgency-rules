@@ -74,6 +74,12 @@ By default, slots before the current date and time are excluded. Use `--as-of-da
 
 The Streamlit page in `app.py` reads the message, urgency, and booking CSV outputs. It sorts safety-urgent messages first, then soon, then routine; within each level, earlier `received_at` values appear first. It shows the message, urgency, fix path, booking details, and service center.
 
+### Queue page prompt
+
+Key prompt used to build the page: “Build a Streamlit page called Morning fault queue in `app.py`. Read `classify_batch.py` and `book_support.py`. Order messages with `safety_urgent` first, then the other urgency levels, and show earlier arrivals first within each level. Show each message's urgency tag, fix path, booked slot, and service center. Add a paste box that classifies a new message, validates it with the Pydantic model, books a slot, adds it to the queue, and updates the counts.”
+
+One change made after the initial page prompt: added an **Urgent wait** column that calculates arrival-to-slot wait time for booked safety-urgent messages and marks waits over 24 hours with a warning symbol.
+
 The page also has a **Tag and book** form. It sends a pasted message through `classify_batch.py`, validates the result with `UrgencyAssessment`, and uses `book_support.py`'s `book_slot` function to reserve an unused compatible slot. You can supply a message ID or let the page generate one. Optional received date and time fields default independently to the latest arrival timestamp in the overnight batch. New entries are stored in local `manual_*.csv` files, which are ignored by Git, and appear in the queue after the page refreshes. If no future compatible slot is open, the message is still added with an unbooked status.
 
 Install and launch it with:
