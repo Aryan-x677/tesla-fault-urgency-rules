@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from datetime import datetime, timedelta
+from datetime import date, datetime, time, timedelta
 from pathlib import Path
 from uuid import uuid4
 
@@ -125,6 +125,16 @@ def append_private_row(path: Path, row: dict[str, str], columns: list[str]) -> N
         raise ValueError(f"Message {row['message_id']} is already in the manual queue.")
     combined = pd.concat([existing, pd.DataFrame([row], columns=columns)], ignore_index=True)
     combined.to_csv(path, index=False, encoding="utf-8")
+
+
+def latest_batch_arrival() -> datetime:
+    arrivals = pd.to_datetime(
+        pd.read_csv(MESSAGE_FILE, usecols=["received_at"], dtype=str)["received_at"],
+        errors="coerce",
+    ).dropna()
+    if arrivals.empty:
+        raise ValueError("The overnight batch has no valid received_at timestamps.")
+    return arrivals.max().to_pydatetime()
 
 
 def make_new_booking(
@@ -269,6 +279,11 @@ st.subheader("Add a message")
 known_centers = sorted(center for center in queue["service_center"].unique() if center and center != "Not provided")
 if not known_centers:
     known_centers = ["Not provided"]
+try:
+    batch_latest_arrival = latest_batch_arrival()
+except (OSError, ValueError, pd.errors.ParserError) as exc:
+    st.error(f"Could not determine the batch's latest arrival time: {exc}")
+    st.stop()
 
 with st.form("manual_fault_intake", clear_on_submit=True):
     intake_cols = st.columns([2, 1])
@@ -282,6 +297,9 @@ with st.form("manual_fault_intake", clear_on_submit=True):
         intake_center = st.selectbox("Service center", known_centers)
         intake_code = st.text_input("Alert code (optional)", value="NONE")
         intake_id = st.text_input("Message ID (optional)", placeholder="Generated if left blank")
+        intake_date = st.text_input("Received date (optional, YYYY-MM-DD)", placeholder="Uses latest batch date")
+        intake_time = st.text_input("Received time (optional, HH:MM)", placeholder="Uses latest batch time")
+        st.caption(f"Blank date/time defaults to {batch_latest_arrival:%Y-%m-%d %H:%M}.")
     submitted = st.form_submit_button("Tag and book", type="primary")
 
 if submitted:
@@ -293,9 +311,16 @@ if submitted:
         if message_id in set(queue["message_id"]):
             st.error(f"Message ID {message_id} is already in the queue.")
             st.stop()
+        try:
+            selected_date = date.fromisoformat(intake_date.strip()) if intake_date.strip() else batch_latest_arrival.date()
+            selected_time = time.fromisoformat(intake_time.strip()) if intake_time.strip() else batch_latest_arrival.time()
+            received_at = datetime.combine(selected_date, selected_time)
+        except ValueError:
+            st.error("Received date must use YYYY-MM-DD and received time must use HH:MM.")
+            st.stop()
         message_row = {
             "message_id": message_id,
-            "received_at": now.isoformat(timespec="seconds"),
+            "received_at": received_at.isoformat(timespec="seconds"),
             "channel": "morning_queue",
             "customer_name": "",
             "vehicle_model": "",
